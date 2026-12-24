@@ -1,4 +1,4 @@
-import { Member } from "member";
+import { Member } from "./member";
 import { IStorage } from "./storage";
 
 export class NoStorage implements IStorage {
